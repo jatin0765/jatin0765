@@ -1,9 +1,11 @@
  <!-- ╔══════════════════════════════════════════════════════════════════════╗
-     ║  JATIN PRAKASH · github.com/jatin0765 · profile README v3.0         ║
+     ║  JATIN PRAKASH · github.com/jatin0765 · profile README v4.0         ║
      ║  Palette: #39D353 · #26A641 · #9BE9A8 | red accent #F85149          ║
      ║  bg #0D1117 · #161B22                                               ║
      ║  Needs: assets/banner.svg + .github/workflows/snake.yml             ║
      ╚══════════════════════════════════════════════════════════════════════╝ -->
+
+<!-- 👀 Reading the source code of a README? Respect. You're one of us. -->
 
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
 
@@ -11,14 +13,14 @@
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg" alt="Jatin Prakash" width="100%">
 </p>
 
-<h1 align="center">
+<h2 align="center">
   Hey there, welcome to my terminal
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="waving hand">
-</h1>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" alt="waving hand">
+</h2>
 
 <p align="center">
   <a href="https://github.com/jatin0765">
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=39D353&center=true&vCenter=true&width=700&height=45&lines=%3E_+B.Tech+CSE+%40+Graphic+Era+University;%3E_+Machine+Learning+%C3%97+Data+Visualization;%3E_+Teaching+machines+to+see+patterns+%F0%9F%A7%A0;%3E_+git+commit+-m+%22it+works%2C+don%27t+touch+it%22">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=39D353&center=true&vCenter=true&width=620&height=40&lines=%3E_+B.Tech+CSE+%40+Graphic+Era+University;%3E_+Machine+Learning+%C3%97+Data+Visualization;%3E_+Teaching+machines+to+see+patterns+%F0%9F%A7%A0;%3E_+git+commit+-m+%22it+works%2C+don%27t+touch+it%22">
   </a>
 </p>
 
@@ -28,9 +30,15 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22">
 </p>
 
-<!-- ═══════════════════ 2. TERMINAL / NEOFETCH INTRO ═══════════════════ -->
+<!-- ═══════════════════ 2. SSH INTRO (animated) ═══════════════════ -->
 
-<h2 align="center">💻 ~/whoami</h2>
+<p align="center">
+  <img alt="SSH login animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=600&color=39D353&background=0D1117&multiline=true&repeat=false&width=560&height=150&lines=%24+ssh+guest%40jatin0765;%5B%E2%9C%93%5D+Connection+established;%5B%E2%9C%93%5D+Bypassing+firewall...+just+kidding;%5B%E2%9C%93%5D+Loading+modules%3A+numpy%2C+pandas%2C+torch;%5B!%5D+Access+granted.+Welcome%2C+visitor.">
+</p>
+
+<!-- ═══════════════════ 3. TERMINAL / NEOFETCH ═══════════════════ -->
+
+<h3 align="center">💻 ~/whoami</h3>
 
 ```bash
 jatin@geu:~$ neofetch
@@ -45,35 +53,24 @@ jatin@geu:~$ neofetch
                      Location .. Dehradun, India 🇮🇳
 ```
 
-```bash
-jatin@geu:~$ ./boot.sh
-[  OK  ] Loading brain.exe ...................... done
-[  OK  ] Mounting /dev/coffee ................... done
-[  OK  ] Importing numpy, pandas, torch ......... done
-[ WARN ] Sleep schedule not found ............... ignored
-[  OK  ] Ready to build something awesome  █
-```
-
 ```typescript
 const jatin = {
   alias: "jatin0765",
   role: "B.Tech CSE Student · Aspiring ML Engineer",
   university: "Graphic Era Deemed University",
-  location: "Dehradun, India 🇮🇳",
   currentlyLearning: [
     "Machine Learning (supervised, unsupervised, deep learning)",
     "Model visualization & explainability (SHAP, Grad-CAM)",
     "Data storytelling with Matplotlib / Plotly",
   ],
   askMeAbout: ["Python", "Machine Learning basics", "Data visualization", "Git & GitHub"],
-  funFact: "90% of my code is mine. The other 90% is from Stack Overflow. The math doesn't add up, neither does my sleep schedule.",
   motto: "Break it. Fix it. Visualize it. Repeat.",
 } as const;
 ```
 
-<!-- ═══════════════════════ 3. ABOUT ME ═══════════════════════ -->
+<!-- ═══════════════════════ 4. ABOUT ME ═══════════════════════ -->
 
-<h2 align="center">🧬 About Me</h2>
+<h3 align="center">🧬 cat about_me.md</h3>
 
 <table align="center" width="100%">
   <tr>
@@ -94,7 +91,7 @@ const jatin = {
   </tr>
 </table>
 
-<h3 align="center">🧪 My ML Learning Pipeline</h3>
+<h4 align="center">🧪 My ML Learning Pipeline</h4>
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#161B22','primaryTextColor':'#9BE9A8','primaryBorderColor':'#39D353','lineColor':'#F85149','fontFamily':'monospace'}}}%%
@@ -102,14 +99,34 @@ flowchart LR
   A["📥 Data"] --> B["🧹 Clean"] --> C["🧠 Train"] --> D["📏 Evaluate"] --> E["📈 Visualize"] --> F["🚀 Deploy"]
 ```
 
-<!-- ═══════════════════════ 4. TECH STACK ═══════════════════════ -->
+<!-- ═══════════════════ 5. GIT LOG OF MY LIFE (new) ═══════════════════ -->
+
+<!-- Edit the commit messages to match your real journey. Keep them short. -->
+
+<h3 align="center">🌿 git log --graph --life</h3>
+
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'git0':'#39D353','git1':'#F85149','git2':'#26A641','commitLabelColor':'#9BE9A8','commitLabelBackground':'#161B22','fontFamily':'monospace'},'gitGraph':{'mainBranchName':'life'}}}%%
+gitGraph
+  commit id: "hello world"
+  commit id: "joined B.Tech CSE @ GEU"
+  branch ml
+  checkout ml
+  commit id: "first numpy array"
+  commit id: "first trained model"
+  checkout life
+  merge ml id: "ML x Visualization"
+  commit id: "next: something big" type: HIGHLIGHT
+```
+
+<!-- ═══════════════════════ 6. TECH STACK ═══════════════════════ -->
 
 <!-- Each icon is its own small image (36px) so they sit side by side.
      Delete any <img> for a tool you don't actually use. -->
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<h3 align="center">🛠️ ls ./tech-stack</h3>
 
-<h3 align="center">Languages</h3>
+<h4 align="center">Languages</h4>
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java">&nbsp;&nbsp;
@@ -119,7 +136,7 @@ flowchart LR
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="36" height="36" alt="C" title="C">
 </p>
 
-<h3 align="center">AI / ML &amp; Data</h3>
+<h4 align="center">AI / ML &amp; Data</h4>
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" width="36" height="36" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" width="36" height="36" alt="TensorFlow" title="TensorFlow">&nbsp;&nbsp;
@@ -129,7 +146,7 @@ flowchart LR
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jupyter/jupyter-original.svg" width="36" height="36" alt="Jupyter" title="Jupyter">
 </p>
 
-<h3 align="center">Frontend</h3>
+<h4 align="center">Frontend</h4>
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="36" height="36" alt="HTML5" title="HTML5">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="36" height="36" alt="CSS3" title="CSS3">&nbsp;&nbsp;
@@ -138,7 +155,7 @@ flowchart LR
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="36" height="36" alt="Figma" title="Figma">
 </p>
 
-<h3 align="center">Backend &amp; Databases</h3>
+<h4 align="center">Backend &amp; Databases</h4>
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="36" height="36" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
@@ -147,7 +164,7 @@ flowchart LR
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
 </p>
 
-<h3 align="center">Tools &amp; DevOps</h3>
+<h4 align="center">Tools &amp; DevOps</h4>
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker">&nbsp;&nbsp;
@@ -156,7 +173,7 @@ flowchart LR
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="36" height="36" alt="Postman" title="Postman">
 </p>
 
-<!-- ═════════════════════ 5. GITHUB ANALYTICS ═════════════════════ -->
+<!-- ═════════════════════ 7. GITHUB ANALYTICS ═════════════════════ -->
 
 <!--
   NOTE: The public github-readme-stats instance (github-readme-stats.vercel.app)
@@ -165,7 +182,7 @@ flowchart LR
   add a PAT_1 environment variable, then replace the host in the URLs below.
 -->
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h3 align="center">📊 git log --stats</h3>
 
 <p align="center">
   <picture>
@@ -207,14 +224,14 @@ flowchart LR
   <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=jatin0765&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=12">
 </p>
 
-<!-- ═══════════════ 6. CONTRIBUTION CALENDAR (SNAKE) ═══════════════ -->
+<!-- ═══════════════ 8. CONTRIBUTION CALENDAR (SNAKE) ═══════════════ -->
 
 <!--
   Needs .github/workflows/snake.yml (Platane/snk@v3, publishes to the "output" branch).
-  Run it once from the Actions tab: "Generate Snake" -> Run workflow.
+  Runs automatically every 12 hours, or manually: Actions -> Generate Snake -> Run workflow.
 -->
 
-<h2 align="center">🐍 Contribution Calendar</h2>
+<h3 align="center">🐍 ./snake --eat-commits</h3>
 
 <p align="center">
   <picture>
@@ -224,9 +241,9 @@ flowchart LR
   </picture>
 </p>
 
-<!-- ═══════════════════ 7. FEATURED PROJECTS ═══════════════════ -->
+<!-- ═══════════════════ 9. FEATURED PROJECTS ═══════════════════ -->
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h3 align="center">🚀 ls ~/projects</h3>
 
 ```bash
 jatin@geu:~/projects$ ls -la
@@ -268,23 +285,43 @@ On branch main — new drops incoming, stay tuned 👀
 </table>
 -->
 
-<!-- ═══════════════════ 8. CODING ACTIVITY (optional) ═══════════════════ -->
+<!-- ═══════════════════ 10. CODING ACTIVITY (optional) ═══════════════════ -->
 
 <!--
   OPTIONAL: WakaTime coding stats.
   Needs a WakaTime account (wakatime.com) with the editor plugin installed and
   "Display code time publicly" enabled. To enable: replace WAKATIME_USERNAME and uncomment.
 
-<h2 align="center">⏱️ Coding Activity</h2>
+<h3 align="center">⏱️ uptime --coding</h3>
 
 <p align="center">
   <img alt="WakaTime stats" src="https://github-readme-stats.vercel.app/api/wakatime?username=WAKATIME_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641">
 </p>
 -->
 
-<!-- ═══════════════════════ 9. CONNECT ═══════════════════════ -->
+<!-- ═══════════════════ 11. SECRET FILE (easter egg) ═══════════════════ -->
 
-<h2 align="center">🤝 Let's Connect</h2>
+<!-- Edit the lines inside the code block to your own hot takes. -->
+
+<details>
+<summary><b>🔐 ./decrypt secret.txt</b> &nbsp;<sub>(click if you dare)</sub></summary>
+<br>
+
+```bash
+[*] Decrypting secret.txt ......... ██████████ 100%
+[*] Integrity check ............... passed
+
+> Dark mode over everything.
+> "It works on my machine" is a valid deployment strategy.
+> Bugs fixed today: 3 · Bugs created today: 5
+> If you read this far, we should probably build something together.
+```
+
+</details>
+
+<!-- ═══════════════════════ 12. CONNECT ═══════════════════════ -->
+
+<h3 align="center">🤝 ping jatin</h3>
 
 <!-- Brand-colour badges. Delete any line you don't use. Replace the [PLACEHOLDERS] in the links. -->
 <p align="center">
@@ -296,7 +333,7 @@ On branch main — new drops incoming, stay tuned 👀
   <a href="mailto:[YOUR_EMAIL]"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-<!-- ═══════════════════════ 10. FOOTER ═══════════════════════ -->
+<!-- ═══════════════════════ 13. FOOTER ═══════════════════════ -->
 
 <p align="center">
   <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:39D353,100:0D1117&height=2">
@@ -309,7 +346,7 @@ On branch main — new drops incoming, stay tuned 👀
 
 <p align="center">
   <a href="https://github.com/jatin0765">
-    <img alt="exit 0" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=26A641&center=true&vCenter=true&width=420&height=30&lines=%24+echo+%22Thanks+for+visiting%21%22;%24+exit+0">
+    <img alt="exit 0" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1500&color=26A641&center=true&vCenter=true&width=400&height=28&lines=%24+echo+%22Thanks+for+visiting%21%22;%24+exit+0">
   </a>
 </p>
 
