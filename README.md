@@ -6,14 +6,12 @@
 
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1A1A2E,100:FF69B4&height=240&section=header&text=Jatin%20Prakash&fontSize=62&fontColor=F8BBD0&fontAlign=50&fontAlignY=36&desc=%3E_%20B.Tech%20CSE%20%C2%B7%20Machine%20Learning%20%C2%B7%20Visualization&descSize=18&descColor=EF93C4&descAlign=50&descAlignY=58&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=240&section=header&text=Jatin%20Prakash&fontSize=62&fontColor=ffffff&fontAlign=50&fontAlignY=36&desc=%3E_%20B.Tech%20CSE%20%C2%B7%20Machine%20Learning%20%C2%B7%20Visualization&descSize=18&descColor=ffffff&descAlign=50&descAlignY=58&animation=fadeIn">
-  <img alt="Jatin Prakash banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,100:FF69B4&height=240&section=header&text=Jatin%20Prakash&fontSize=62&fontColor=ffffff&fontAlign=50&fontAlignY=36&animation=fadeIn" width="100%">
-</picture>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg" alt="Jatin Prakash" width="100%">
+</p>
 
 <h1 align="center">
-  Hey there, I'm Jatin Prakash
+  Hey there, welcome to my terminal
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="waving hand">
 </h1>
 
@@ -24,11 +22,9 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jatin0765/jatin0765/main/profile-3d-contrib/profile-night-rainbow.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jatin0765/jatin0765/main/profile-3d-contrib/profile-green.svg">
-    <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%">
-  </picture>
+  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1A1A2E&color=FF69B4"></a>
+  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1A1A2E&color=EF93C4"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=FF69B4&labelColor=1A1A2E">
 </p>
 
 <!-- ═══════════════════ 2. TERMINAL / NEOFETCH INTRO ═══════════════════ -->
