@@ -2,8 +2,8 @@
 <style>
 text{font-family:'Fira Code',Consolas,'Courier New',monospace}
 .c{fill:currentColor;stroke:currentColor;stroke-width:3;stroke-linejoin:round}
-.t{color:#39D353;animation:pulse 2.6s ease-in-out infinite}
-@keyframes pulse{0%,100%{color:#39D353}50%{color:#9BE9A8}}
+.t{color:#F85149;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{color:#F85149}50%{color:#FF7B72}}
 .b{animation:tw 4s ease-in-out infinite}
 .d1{animation-duration:3.1s;animation-delay:-.6s}.d2{animation-duration:4.7s;animation-delay:-2.1s}
 .d3{animation-duration:3.7s;animation-delay:-1.3s}.d4{animation-duration:5.3s;animation-delay:-3.4s}
