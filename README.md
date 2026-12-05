@@ -45,48 +45,44 @@
   <img alt="SSH login animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=600&color=39D353&background=0D1117&multiline=true&repeat=false&width=520&height=140&lines=%24+ssh+guest%40jatin0765;%5B%E2%9C%93%5D+Connection+established;%5B%E2%9C%93%5D+Bypassing+firewall...+just+kidding;%5B%E2%9C%93%5D+Loading+modules%3A+numpy%2C+pandas%2C+torch;%5B!%5D+Access+granted.+Welcome%2C+visitor.">
 </p>
 
-<!-- ═══════════════════ 3. TERMINAL / NEOFETCH ═══════════════════ -->
+<!-- ═══════════════ 3. NEOFETCH (photo + info, one card) ═══════════════ -->
 
 <h4 align="center">💻 ~/whoami</h4>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="30%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/me.png" width="180" alt="Jatin Prakash">
+    </td>
+    <td width="70%" valign="middle">
 
 ```bash
 jatin@geu:~$ neofetch
 
-     ██╗██████╗      jatin@dehradun
-     ██║██╔══██╗     ─────────────────────────────────
-     ██║██████╔╝     OS ........ B.Tech CSE (Student v4.0)
-██   ██║██╔═══╝      Host ...... Graphic Era Deemed University
-╚█████╔╝██║          Kernel .... Machine Learning
- ╚════╝ ╚═╝          Shell ..... Python + curiosity
-                     Uptime .... 24/7 (powered by chai ☕)
-                     Location .. Dehradun, India 🇮🇳
+jatin@dehradun
+──────────────────────────────────────
+OS .......... B.Tech CSE (Student v4.0)
+Host ........ Graphic Era Deemed University
+Kernel ...... Machine Learning
+Shell ....... Python + curiosity
+Learning .... ML · Model viz · Explainable AI
+Project ..... 🔒 classified, dropping soon...
+Looking for . ML internships · OSS · hackathons
+Uptime ...... 24/7 (powered by chai ☕)
+Location .... Dehradun, India
+Fun fact .... 90% of my code is mine, the other
+              90% is from Stack Overflow.
 ```
+
+</td>
+  </tr>
+</table>
+
+<!-- ═══════════════ 4. ML ANIMATIONS (training log + neural net) ═══════════════ -->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/training-log.svg" alt="Animated model training log" width="75%">
 </p>
-
-<!-- ═══════════════════════ 4. ABOUT ME ═══════════════════════ -->
-
-<h4 align="center">🧬 cat about_me.md</h4>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="65%" valign="middle">
-
-- 🎓 **Degree:** B.Tech in Computer Science & Engineering
-- 🏫 **University:** Graphic Era Deemed to be University
-- 🔭 **Current project:** `🔒 classified — dropping soon...`
-- 🧠 **Learning:** Machine Learning, model visualization & explainable AI
-- 🤝 **Looking for:** ML internships, open-source contributions, hackathon teams
-- ⚡ **Fun fact:** 90% of my code is mine, the other 90% is from Stack Overflow. The math doesn't add up, neither does my sleep schedule.
-
-</td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/me.png" width="200" alt="Jatin Prakash">
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg" alt="Animated neural network" width="75%">
