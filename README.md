@@ -24,10 +24,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1A1A2E&color=FF69B4"></a>
-  <!-- Tip: swap "jatin0765/jatin0765" for your flagship repo later to show its stars. -->
-  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1A1A2E&color=EF93C4"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=FF69B4&labelColor=1A1A2E">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jatin0765/jatin0765/main/profile-3d-contrib/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jatin0765/jatin0765/main/profile-3d-contrib/profile-green.svg">
+    <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%">
+  </picture>
 </p>
 
 <!-- ═══════════════════ 2. TERMINAL / NEOFETCH INTRO ═══════════════════ -->
