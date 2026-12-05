@@ -1,14 +1,15 @@
- <!-- ╔══════════════════════════════════════════════════════════════════╗
-     ║  Jatin Prakash · github.com/jatin0765 · profile README          ║
-     ║  Palette: #EF93C4 · #F8BBD0 · #FF69B4  |  bg #0D1117 · #1A1A2E ║
-     ╚══════════════════════════════════════════════════════════════════╝ -->
+ <!-- ╔══════════════════════════════════════════════════════════════════════╗
+     ║  JATIN PRAKASH · github.com/jatin0765 · profile README v2.0         ║
+     ║  Palette: #EF93C4 · #F8BBD0 · #FF69B4  |  bg #0D1117 · #1A1A2E     ║
+     ║  Workflows needed: .github/workflows/snake.yml + 3d-contrib.yml     ║
+     ╚══════════════════════════════════════════════════════════════════════╝ -->
 
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,50:EF93C4,100:FF69B4&height=220&section=header&text=Jatin%20Prakash&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Jatin%20Prakash&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn">
-  <img alt="Jatin Prakash banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=220&section=header&text=Jatin%20Prakash&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1A1A2E,100:FF69B4&height=240&section=header&text=Jatin%20Prakash&fontSize=62&fontColor=F8BBD0&fontAlign=50&fontAlignY=36&desc=%3E_%20B.Tech%20CSE%20%C2%B7%20Machine%20Learning%20%C2%B7%20Visualization&descSize=18&descColor=EF93C4&descAlign=50&descAlignY=58&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=240&section=header&text=Jatin%20Prakash&fontSize=62&fontColor=ffffff&fontAlign=50&fontAlignY=36&desc=%3E_%20B.Tech%20CSE%20%C2%B7%20Machine%20Learning%20%C2%B7%20Visualization&descSize=18&descColor=ffffff&descAlign=50&descAlignY=58&animation=fadeIn">
+  <img alt="Jatin Prakash banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,100:FF69B4&height=240&section=header&text=Jatin%20Prakash&fontSize=62&fontColor=ffffff&fontAlign=50&fontAlignY=36&animation=fadeIn" width="100%">
 </picture>
 
 <h1 align="center">
@@ -18,44 +19,58 @@
 
 <p align="center">
   <a href="https://github.com/jatin0765">
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=620&height=40&lines=%3E+Building+things+that+matter;%3E+Turning+coffee+into+clean+code;%3E+Always+learning%2C+always+shipping;%3E+git+commit+-m+%22keep+growing%22">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=700&height=45&lines=%3E_+B.Tech+CSE+%40+Graphic+Era+University;%3E_+Machine+Learning+%C3%97+Data+Visualization;%3E_+Teaching+machines+to+see+patterns+%F0%9F%A7%A0;%3E_+git+commit+-m+%22it+works%2C+don%27t+touch+it%22">
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1A1A2E&color=FF69B4"></a>
-  <!-- Tip: swap "jatin0765/jatin0765" for your flagship repo to show its stars. -->
+  <!-- Tip: swap "jatin0765/jatin0765" for your flagship repo later to show its stars. -->
   <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1A1A2E&color=EF93C4"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=FF69B4&labelColor=1A1A2E">
 </p>
 
-<!-- ═══════════════════ 2. TERMINAL-STYLE INTRO ═══════════════════ -->
+<!-- ═══════════════════ 2. TERMINAL / NEOFETCH INTRO ═══════════════════ -->
 
 <h2 align="center">💻 ~/whoami</h2>
 
 ```bash
-jatin@github:~$ whoami
-jatin-prakash
+jatin@geu:~$ neofetch
 
-jatin@github:~$ cat intro.txt
-Developer who loves turning ideas into working software.
-Curious by default. Pragmatic by habit. Pink by choice. 🌸
-
-jatin@github:~$ ./status.sh
-[ OK ] Coffee loaded
-[ OK ] Editor open
-[ OK ] Ready to build  █
+     ██╗██████╗      jatin@dehradun
+     ██║██╔══██╗     ─────────────────────────────────
+     ██║██████╔╝     OS ........ B.Tech CSE (Student v4.0)
+██   ██║██╔═══╝      Host ...... Graphic Era Deemed University
+╚█████╔╝██║          Kernel .... Machine Learning
+ ╚════╝ ╚═╝          Shell ..... Python + curiosity
+                     Uptime .... 24/7 (powered by chai ☕)
+                     Location .. Dehradun, India 🇮🇳
 ```
 
-```javascript
+```bash
+jatin@geu:~$ ./boot.sh
+[  OK  ] Loading brain.exe ...................... done
+[  OK  ] Mounting /dev/coffee ................... done
+[  OK  ] Importing numpy, pandas, torch ......... done
+[ WARN ] Sleep schedule not found ............... ignored
+[  OK  ] Ready to build something awesome  █
+```
+
+```typescript
 const jatin = {
-  name: "Jatin Prakash",
-  username: "jatin0765",
-  role: "[YOUR_ROLE]",
-  currentlyLearning: ["[TECH_1]", "[TECH_2]"],
-  askMeAbout: ["[TOPIC_1]", "[TOPIC_2]", "[TOPIC_3]"],
-  funFact: "[YOUR_FUN_FACT]",
-};
+  alias: "jatin0765",
+  role: "B.Tech CSE Student · Aspiring ML Engineer",
+  university: "Graphic Era Deemed University",
+  location: "Dehradun, India 🇮🇳",
+  currentlyLearning: [
+    "Machine Learning (supervised, unsupervised, deep learning)",
+    "Model visualization & explainability (SHAP, Grad-CAM)",
+    "Data storytelling with Matplotlib / Plotly",
+  ],
+  askMeAbout: ["Python", "Machine Learning basics", "Data visualization", "Git & GitHub"],
+  funFact: "90% of my code is mine. The other 90% is from Stack Overflow. The math doesn't add up, neither does my sleep schedule.",
+  motto: "Break it. Fix it. Visualize it. Repeat.",
+} as const;
 ```
 
 <!-- ═══════════════════════ 3. ABOUT ME ═══════════════════════ -->
@@ -67,13 +82,13 @@ const jatin = {
   <tr>
     <td width="65%" valign="middle">
 
-- 🎓 **Degree:** [YOUR_DEGREE]
-- 🏫 **University:** [YOUR_UNIVERSITY]
-- 💼 **Role:** [YOUR_ROLE]
-- 🔭 **Current project:** [CURRENT_PROJECT]
-- 🌱 **Learning:** [CURRENTLY_LEARNING]
-- 📍 **Location:** [YOUR_LOCATION]
-- ⚡ **Fun fact:** [YOUR_FUN_FACT]
+- 🎓 **Degree:** B.Tech in Computer Science & Engineering
+- 🏫 **University:** Graphic Era Deemed to be University
+- 💼 **Role:** CSE Student · Aspiring ML Engineer
+- 🔭 **Current project:** `🔒 classified — dropping soon...`
+- 🧠 **Learning:** Machine Learning, model visualization & explainable AI
+- 📍 **Location:** Dehradun, India
+- ⚡ **Fun fact:** 90% of my code is mine, the other 90% is from Stack Overflow. The math doesn't add up, neither does my sleep schedule.
 
 </td>
     <td width="35%" align="center" valign="middle">
@@ -82,7 +97,17 @@ const jatin = {
   </tr>
 </table>
 
+<h3 align="center">🧬 My ML Learning Pipeline</h3>
+
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1A1A2E','primaryTextColor':'#F8BBD0','primaryBorderColor':'#FF69B4','lineColor':'#EF93C4','fontFamily':'monospace'}}}%%
+flowchart LR
+  A["📥 Data"] --> B["🧹 Clean"] --> C["🧠 Train"] --> D["📏 Evaluate"] --> E["📈 Visualize"] --> F["🚀 Deploy"]
+```
+
 <!-- ═══════════════════════ 4. TECH STACK ═══════════════════════ -->
+
+<!-- Delete any icon you don't actually use: the list should reflect what you really know. -->
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -95,6 +120,23 @@ const jatin = {
       <img alt="Languages" src="https://skillicons.dev/icons?i=py,java,js,ts,cpp,c">
     </picture>
   </a>
+</p>
+
+<h3 align="center">AI / ML &amp; Data</h3>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv&theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv&theme=light">
+      <img alt="AI and ML" src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv">
+    </picture>
+  </a>
+  <br>
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-FF69B4?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-EF93C4?style=flat-square&logo=pandas&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-FF69B4?style=flat-square&logo=numpy&logoColor=white">
+  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-EF93C4?style=flat-square&logo=plotly&logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-FF69B4?style=flat-square&logo=jupyter&logoColor=white">
 </p>
 
 <h3 align="center">Frontend</h3>
@@ -184,44 +226,10 @@ const jatin = {
 <!-- ═════════════════ 6. 3D CONTRIBUTION CALENDAR ═════════════════ -->
 
 <!--
-  SETUP (yoshi389111/github-profile-3d-contrib):
-  1. Create .github/workflows/3d-contrib.yml with the YAML below.
-  2. Repo → Settings → Actions → General → Workflow permissions → "Read and write permissions".
-  3. Actions tab → "GitHub-Profile-3D-Contrib" → Run workflow (first run).
-  4. SVGs appear in /profile-3d-contrib/. If your contributions don't show up with the
-     default token, create a PAT (read:user) and store it as a secret, e.g. GH_PAT,
-     then use `GITHUB_TOKEN: ${{ secrets.GH_PAT }}`.
-  5. Swap the SVG filenames below for any other theme the action generates
-     (profile-night-rainbow.svg, profile-season.svg, profile-gitblock.svg, ...).
-
-  --- .github/workflows/3d-contrib.yml ---
-  name: GitHub-Profile-3D-Contrib
-
-  on:
-    schedule:
-      - cron: "0 18 * * *"
-    workflow_dispatch:
-
-  permissions:
-    contents: write
-
-  jobs:
-    build:
-      runs-on: ubuntu-latest
-      name: generate-github-profile-3d-contrib
-      steps:
-        - uses: actions/checkout@v4
-        - uses: yoshi389111/github-profile-3d-contrib@0.7.1
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-            USERNAME: ${{ github.repository_owner }}
-        - name: Commit & push
-          run: |
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A .
-            git commit -m "chore: generate 3D contribution graph" || exit 0
-            git push
+  Needs .github/workflows/3d-contrib.yml (yoshi389111/github-profile-3d-contrib).
+  Setup: Settings -> Actions -> General -> Workflow permissions -> "Read and write",
+  then Actions tab -> "GitHub-Profile-3D-Contrib" -> Run workflow.
+  Output SVGs land in /profile-3d-contrib/. Other themes: profile-season.svg, profile-gitblock.svg ...
 -->
 
 <h2 align="center">🧊 3D Contribution Calendar</h2>
@@ -237,45 +245,8 @@ const jatin = {
 <!-- ═══════════════════ 7. CONTRIBUTION SNAKE ═══════════════════ -->
 
 <!--
-  SETUP (Platane/snk):
-  1. Create .github/workflows/snake.yml with the YAML below.
-  2. Repo → Settings → Actions → General → Workflow permissions → "Read and write permissions".
-  3. Actions tab → "Generate Snake" → Run workflow. It publishes to the "output" branch.
-  4. The images below load from that branch.
-
-  --- .github/workflows/snake.yml ---
-  name: Generate Snake
-
-  on:
-    schedule:
-      - cron: "0 */12 * * *"
-    workflow_dispatch:
-    push:
-      branches: [main]
-
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      timeout-minutes: 10
-      steps:
-        - name: Generate snake SVGs
-          uses: Platane/snk@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-snake.svg?color_snake=#FF69B4&color_dots=#ebedf0,#F8BBD0,#EF93C4,#FF69B4,#D6006F
-              dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#161B22,#5C2A44,#A8487F,#EF93C4,#FF69B4
-
-        - name: Push to output branch
-          uses: crazy-max/ghaction-github-pages@v3.1.0
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  Needs .github/workflows/snake.yml (Platane/snk@v3, publishes to the "output" branch,
+  permissions: contents: write). Run it once from the Actions tab.
 -->
 
 <h2 align="center">🐍 Contribution Snake</h2>
@@ -292,41 +263,52 @@ const jatin = {
 
 <h2 align="center">🚀 Featured Projects</h2>
 
-<!-- Replace REPO_NAME_1 … REPO_NAME_4 with your repository names. -->
+```bash
+jatin@geu:~/projects$ ls -la
+total 0
+drwxr-xr-x  classified/     # 🔒 something big is compiling...
+jatin@geu:~/projects$ git status
+On branch main — new drops incoming, stay tuned 👀
+```
+
+<!--
+  WHEN YOU HAVE REPOS: delete the terminal block above, then uncomment this grid
+  and replace REPO_NAME_1 ... REPO_NAME_4 with your repository names.
+
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://github.com/jatin0765/[REPO_NAME_1]">
-        <img alt="[REPO_NAME_1]" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_1&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+      <a href="https://github.com/jatin0765/REPO_NAME_1">
+        <img alt="REPO_NAME_1" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_1&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/jatin0765/[REPO_NAME_2]">
-        <img alt="[REPO_NAME_2]" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_2&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+      <a href="https://github.com/jatin0765/REPO_NAME_2">
+        <img alt="REPO_NAME_2" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_2&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
       </a>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/jatin0765/[REPO_NAME_3]">
-        <img alt="[REPO_NAME_3]" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_3&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+      <a href="https://github.com/jatin0765/REPO_NAME_3">
+        <img alt="REPO_NAME_3" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_3&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/jatin0765/[REPO_NAME_4]">
-        <img alt="[REPO_NAME_4]" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_4&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+      <a href="https://github.com/jatin0765/REPO_NAME_4">
+        <img alt="REPO_NAME_4" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_4&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
       </a>
     </td>
   </tr>
 </table>
+-->
 
 <!-- ═══════════════════ 9. CODING ACTIVITY (optional) ═══════════════════ -->
 
 <!--
   OPTIONAL: WakaTime coding stats.
-  Requires a WakaTime account (wakatime.com) with the editor plugin installed, and
-  "Display code time publicly" enabled in WakaTime → Settings → Profile.
-  To enable: replace WAKATIME_USERNAME, then uncomment this whole block.
+  Needs a WakaTime account (wakatime.com) with the editor plugin installed and
+  "Display code time publicly" enabled. To enable: replace WAKATIME_USERNAME and uncomment.
 
 <h2 align="center">⏱️ Coding Activity</h2>
 
@@ -339,24 +321,35 @@ const jatin = {
 
 <h2 align="center">🤝 Let's Connect</h2>
 
-<!-- If a shields.io logo (e.g. LinkedIn) ever stops rendering, remove "&logo=..." and keep the text. -->
+<!-- Brand-colour badges. Delete any line you don't use. Replace the [PLACEHOLDERS] in the links. -->
 <p align="center">
-  <a href="https://linkedin.com/in/[YOUR_LINKEDIN]"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://x.com/[YOUR_X_HANDLE]"><img alt="X" src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://instagram.com/[YOUR_INSTAGRAM]"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://tiktok.com/@[YOUR_TIKTOK]"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white"></a>
-  <a href="https://youtube.com/@[YOUR_YOUTUBE]"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="mailto:[YOUR_EMAIL]"><img alt="Email" src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://linkedin.com/in/[YOUR_LINKEDIN]"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/[YOUR_X_HANDLE]"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://instagram.com/[YOUR_INSTAGRAM]"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://tiktok.com/@[YOUR_TIKTOK]"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://youtube.com/@[YOUR_YOUTUBE]"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="mailto:[YOUR_EMAIL]"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 <!-- ═══════════════════════ 11. FOOTER ═══════════════════════ -->
 
 <p align="center">
-  <i>"[YOUR_FAVORITE_DEV_QUOTE]" — [QUOTE_AUTHOR]</i>
+  <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FF69B4,100:0D1117&height=2">
+</p>
+
+<p align="center">
+  <i>"Talk is cheap. Show me the code."</i><br>
+  <sub>— Linus Torvalds</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jatin0765">
+    <img alt="exit 0" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=EF93C4&center=true&vCenter=true&width=420&height=30&lines=%24+echo+%22Thanks+for+visiting%21%22;%24+exit+0">
+  </a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:1A1A2E&height=120&section=footer&animation=twinkling">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:1A1A2E,100:0D1117&height=120&section=footer&animation=twinkling">
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=120&section=footer&animation=twinkling">
   <img alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:EF93C4&height=120&section=footer&animation=twinkling" width="100%">
 </picture>
