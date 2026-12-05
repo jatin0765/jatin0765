@@ -89,7 +89,7 @@ const jatin = {
 
 </td>
     <td width="35%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding animation">
+      <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/me.png" width="200" alt="Jatin Prakash">
     </td>
   </tr>
 </table>
