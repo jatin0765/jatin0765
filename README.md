@@ -1,7 +1,8 @@
  <!-- ╔══════════════════════════════════════════════════════════════════════╗
-     ║  JATIN PRAKASH · github.com/jatin0765 · profile README v2.0         ║
-     ║  Palette: #EF93C4 · #F8BBD0 · #FF69B4  |  bg #0D1117 · #1A1A2E     ║
-     ║  Workflows needed: .github/workflows/snake.yml + 3d-contrib.yml     ║
+     ║  JATIN PRAKASH · github.com/jatin0765 · profile README v3.0         ║
+     ║  Palette: #39D353 · #26A641 · #9BE9A8 | red accent #F85149          ║
+     ║  bg #0D1117 · #161B22                                               ║
+     ║  Needs: assets/banner.svg + .github/workflows/snake.yml             ║
      ╚══════════════════════════════════════════════════════════════════════╝ -->
 
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
@@ -17,14 +18,14 @@
 
 <p align="center">
   <a href="https://github.com/jatin0765">
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=700&height=45&lines=%3E_+B.Tech+CSE+%40+Graphic+Era+University;%3E_+Machine+Learning+%C3%97+Data+Visualization;%3E_+Teaching+machines+to+see+patterns+%F0%9F%A7%A0;%3E_+git+commit+-m+%22it+works%2C+don%27t+touch+it%22">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=39D353&center=true&vCenter=true&width=700&height=45&lines=%3E_+B.Tech+CSE+%40+Graphic+Era+University;%3E_+Machine+Learning+%C3%97+Data+Visualization;%3E_+Teaching+machines+to+see+patterns+%F0%9F%A7%A0;%3E_+git+commit+-m+%22it+works%2C+don%27t+touch+it%22">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1A1A2E&color=FF69B4"></a>
-  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1A1A2E&color=EF93C4"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=FF69B4&labelColor=1A1A2E">
+  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161B22&color=238636"></a>
+  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=161B22&color=F85149"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22">
 </p>
 
 <!-- ═══════════════════ 2. TERMINAL / NEOFETCH INTRO ═══════════════════ -->
@@ -72,9 +73,8 @@ const jatin = {
 
 <!-- ═══════════════════════ 3. ABOUT ME ═══════════════════════ -->
 
-<h2 align="center">🌸 About Me</h2>
+<h2 align="center">🧬 About Me</h2>
 
-<!-- Swap the GIF on the right for any image/GIF you like. -->
 <table align="center" width="100%">
   <tr>
     <td width="65%" valign="middle">
@@ -94,79 +94,66 @@ const jatin = {
   </tr>
 </table>
 
-<h3 align="center">🧬 My ML Learning Pipeline</h3>
+<h3 align="center">🧪 My ML Learning Pipeline</h3>
 
 ```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1A1A2E','primaryTextColor':'#F8BBD0','primaryBorderColor':'#FF69B4','lineColor':'#EF93C4','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#161B22','primaryTextColor':'#9BE9A8','primaryBorderColor':'#39D353','lineColor':'#F85149','fontFamily':'monospace'}}}%%
 flowchart LR
   A["📥 Data"] --> B["🧹 Clean"] --> C["🧠 Train"] --> D["📏 Evaluate"] --> E["📈 Visualize"] --> F["🚀 Deploy"]
 ```
 
 <!-- ═══════════════════════ 4. TECH STACK ═══════════════════════ -->
 
-<!-- Delete any icon you don't actually use: the list should reflect what you really know. -->
+<!-- Each icon is its own small image (36px) so they sit side by side.
+     Delete any <img> for a tool you don't actually use. -->
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <h3 align="center">Languages</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,js,ts,cpp,c&theme=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,js,ts,cpp,c&theme=light">
-      <img alt="Languages" src="https://skillicons.dev/icons?i=py,java,js,ts,cpp,c">
-    </picture>
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" title="C++">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="36" height="36" alt="C" title="C">
 </p>
 
 <h3 align="center">AI / ML &amp; Data</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv&theme=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv&theme=light">
-      <img alt="AI and ML" src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv">
-    </picture>
-  </a>
-  <br>
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-FF69B4?style=flat-square&logo=scikitlearn&logoColor=white">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-EF93C4?style=flat-square&logo=pandas&logoColor=white">
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-FF69B4?style=flat-square&logo=numpy&logoColor=white">
-  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-EF93C4?style=flat-square&logo=plotly&logoColor=white">
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-FF69B4?style=flat-square&logo=jupyter&logoColor=white">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" width="36" height="36" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" width="36" height="36" alt="TensorFlow" title="TensorFlow">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/opencv/opencv-original.svg" width="36" height="36" alt="OpenCV" title="OpenCV">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="36" height="36" alt="pandas" title="pandas">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" width="36" height="36" alt="NumPy" title="NumPy">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jupyter/jupyter-original.svg" width="36" height="36" alt="Jupyter" title="Jupyter">
 </p>
 
 <h3 align="center">Frontend</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,figma&theme=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,figma&theme=light">
-      <img alt="Frontend" src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,figma">
-    </picture>
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="36" height="36" alt="HTML5" title="HTML5">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="36" height="36" alt="CSS3" title="CSS3">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="36" height="36" alt="React" title="React">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="36" height="36" alt="Figma" title="Figma">
 </p>
 
 <h3 align="center">Backend &amp; Databases</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres&theme=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres&theme=light">
-      <img alt="Backend and databases" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres">
-    </picture>
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="36" height="36" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" title="MySQL">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
 </p>
 
 <h3 align="center">Tools &amp; DevOps</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=light">
-      <img alt="Tools and DevOps" src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman">
-    </picture>
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" title="Linux">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" width="36" height="36" alt="VS Code" title="VS Code">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="36" height="36" alt="Postman" title="Postman">
 </p>
 
 <!-- ═════════════════════ 5. GITHUB ANALYTICS ═════════════════════ -->
@@ -182,9 +169,9 @@ flowchart LR
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=FF69B4&fire=FF69B4&currStreakLabel=F8BBD0&currStreakNum=FFFFFF&sideLabels=EF93C4&sideNums=FFFFFF&dates=F8BBD0">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=FFF5FA&ring=FF69B4&fire=FF69B4&currStreakLabel=EF93C4&currStreakNum=333333&sideLabels=EF93C4&sideNums=333333&dates=EF93C4">
-    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=FF69B4&fire=FF69B4&currStreakLabel=F8BBD0&currStreakNum=FFFFFF&sideLabels=EF93C4&sideNums=FFFFFF&dates=F8BBD0">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=9BE9A8&currStreakNum=FFFFFF&sideLabels=26A641&sideNums=FFFFFF&dates=9BE9A8">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=F6FFF8&ring=26A641&fire=F85149&currStreakLabel=26A641&currStreakNum=222222&sideLabels=26A641&sideNums=222222&dates=26A641">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=9BE9A8&currStreakNum=FFFFFF&sideLabels=26A641&sideNums=FFFFFF&dates=9BE9A8">
   </picture>
 </p>
 
@@ -192,16 +179,16 @@ flowchart LR
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jatin0765&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&ring_color=FF69B4">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=jatin0765&show_icons=true&hide_border=true&count_private=true&bg_color=FFF5FA&title_color=FF69B4&text_color=4A4A4A&icon_color=EF93C4&ring_color=FF69B4">
-        <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jatin0765&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&ring_color=FF69B4">
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jatin0765&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&ring_color=39D353">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=jatin0765&show_icons=true&hide_border=true&count_private=true&bg_color=F6FFF8&title_color=1A7F37&text_color=333333&icon_color=26A641&ring_color=26A641">
+        <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jatin0765&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&ring_color=39D353">
       </picture>
     </td>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin0765&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin0765&layout=compact&langs_count=8&hide_border=true&bg_color=FFF5FA&title_color=FF69B4&text_color=4A4A4A">
-        <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin0765&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0">
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin0765&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin0765&layout=compact&langs_count=8&hide_border=true&bg_color=F6FFF8&title_color=1A7F37&text_color=333333">
+        <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin0765&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8">
       </picture>
     </td>
   </tr>
@@ -209,44 +196,25 @@ flowchart LR
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jatin0765&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=FFFFFF&area=true&area_color=FF69B4&hide_border=true&title_color=FF69B4">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jatin0765&bg_color=FFF5FA&color=4A4A4A&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&hide_border=true&title_color=FF69B4">
-    <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=jatin0765&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=FFFFFF&area=true&area_color=FF69B4&hide_border=true&title_color=FF69B4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jatin0765&bg_color=0D1117&color=9BE9A8&line=39D353&point=FFFFFF&area=true&area_color=39D353&hide_border=true&title_color=39D353">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jatin0765&bg_color=F6FFF8&color=333333&line=26A641&point=1A7F37&area=true&area_color=9BE9A8&hide_border=true&title_color=1A7F37">
+    <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=jatin0765&bg_color=0D1117&color=9BE9A8&line=39D353&point=FFFFFF&area=true&area_color=39D353&hide_border=true&title_color=39D353" width="100%">
   </picture>
 </p>
 
-<!-- "radical" is the closest built-in pink theme in github-profile-trophy. -->
+<!-- "matrix" is a built-in green theme in github-profile-trophy. -->
 <p align="center">
-  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=jatin0765&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=12">
+  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=jatin0765&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=12">
 </p>
 
-<!-- ═════════════════ 6. 3D CONTRIBUTION CALENDAR ═════════════════ -->
+<!-- ═══════════════ 6. CONTRIBUTION CALENDAR (SNAKE) ═══════════════ -->
 
 <!--
-  Needs .github/workflows/3d-contrib.yml (yoshi389111/github-profile-3d-contrib).
-  Setup: Settings -> Actions -> General -> Workflow permissions -> "Read and write",
-  then Actions tab -> "GitHub-Profile-3D-Contrib" -> Run workflow.
-  Output SVGs land in /profile-3d-contrib/. Other themes: profile-season.svg, profile-gitblock.svg ...
+  Needs .github/workflows/snake.yml (Platane/snk@v3, publishes to the "output" branch).
+  Run it once from the Actions tab: "Generate Snake" -> Run workflow.
 -->
 
-<h2 align="center">🧊 3D Contribution Calendar</h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
-    <img alt="3D contribution calendar" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%">
-  </picture>
-</p>
-
-<!-- ═══════════════════ 7. CONTRIBUTION SNAKE ═══════════════════ -->
-
-<!--
-  Needs .github/workflows/snake.yml (Platane/snk@v3, publishes to the "output" branch,
-  permissions: contents: write). Run it once from the Actions tab.
--->
-
-<h2 align="center">🐍 Contribution Snake</h2>
+<h2 align="center">🐍 Contribution Calendar</h2>
 
 <p align="center">
   <picture>
@@ -256,7 +224,7 @@ flowchart LR
   </picture>
 </p>
 
-<!-- ═══════════════════ 8. FEATURED PROJECTS ═══════════════════ -->
+<!-- ═══════════════════ 7. FEATURED PROJECTS ═══════════════════ -->
 
 <h2 align="center">🚀 Featured Projects</h2>
 
@@ -276,31 +244,31 @@ On branch main — new drops incoming, stay tuned 👀
   <tr>
     <td align="center">
       <a href="https://github.com/jatin0765/REPO_NAME_1">
-        <img alt="REPO_NAME_1" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_1&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+        <img alt="REPO_NAME_1" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_1&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/jatin0765/REPO_NAME_2">
-        <img alt="REPO_NAME_2" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_2&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+        <img alt="REPO_NAME_2" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_2&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
       </a>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/jatin0765/REPO_NAME_3">
-        <img alt="REPO_NAME_3" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_3&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+        <img alt="REPO_NAME_3" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_3&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/jatin0765/REPO_NAME_4">
-        <img alt="REPO_NAME_4" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_4&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&border_radius=10">
+        <img alt="REPO_NAME_4" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_4&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
       </a>
     </td>
   </tr>
 </table>
 -->
 
-<!-- ═══════════════════ 9. CODING ACTIVITY (optional) ═══════════════════ -->
+<!-- ═══════════════════ 8. CODING ACTIVITY (optional) ═══════════════════ -->
 
 <!--
   OPTIONAL: WakaTime coding stats.
@@ -310,11 +278,11 @@ On branch main — new drops incoming, stay tuned 👀
 <h2 align="center">⏱️ Coding Activity</h2>
 
 <p align="center">
-  <img alt="WakaTime stats" src="https://github-readme-stats.vercel.app/api/wakatime?username=WAKATIME_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4">
+  <img alt="WakaTime stats" src="https://github-readme-stats.vercel.app/api/wakatime?username=WAKATIME_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641">
 </p>
 -->
 
-<!-- ═══════════════════════ 10. CONNECT ═══════════════════════ -->
+<!-- ═══════════════════════ 9. CONNECT ═══════════════════════ -->
 
 <h2 align="center">🤝 Let's Connect</h2>
 
@@ -328,10 +296,10 @@ On branch main — new drops incoming, stay tuned 👀
   <a href="mailto:[YOUR_EMAIL]"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-<!-- ═══════════════════════ 11. FOOTER ═══════════════════════ -->
+<!-- ═══════════════════════ 10. FOOTER ═══════════════════════ -->
 
 <p align="center">
-  <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FF69B4,100:0D1117&height=2">
+  <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:39D353,100:0D1117&height=2">
 </p>
 
 <p align="center">
@@ -341,12 +309,12 @@ On branch main — new drops incoming, stay tuned 👀
 
 <p align="center">
   <a href="https://github.com/jatin0765">
-    <img alt="exit 0" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=EF93C4&center=true&vCenter=true&width=420&height=30&lines=%24+echo+%22Thanks+for+visiting%21%22;%24+exit+0">
+    <img alt="exit 0" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=26A641&center=true&vCenter=true&width=420&height=30&lines=%24+echo+%22Thanks+for+visiting%21%22;%24+exit+0">
   </a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:1A1A2E,100:0D1117&height=120&section=footer&animation=twinkling">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=120&section=footer&animation=twinkling">
-  <img alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:EF93C4&height=120&section=footer&animation=twinkling" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,50:0E4429,100:0D1117&height=120&section=footer&animation=twinkling">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,50:26A641,100:9BE9A8&height=120&section=footer&animation=twinkling">
+  <img alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,100:0D1117&height=120&section=footer&animation=twinkling" width="100%">
 </picture>
