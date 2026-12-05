@@ -1,8 +1,9 @@
 <!-- ╔══════════════════════════════════════════════════════════════════════╗
-     ║  JATIN PRAKASH · github.com/jatin0765 · profile README v5.0         ║
+     ║  JATIN PRAKASH · github.com/jatin0765 · profile README v6.0         ║
      ║  Palette: #39D353 · #26A641 · #9BE9A8 | red accent #F85149          ║
      ║  bg #0D1117 · #161B22                                               ║
-     ║  Needs: assets/banner.svg + .github/workflows/snake.yml             ║
+     ║  Needs: assets/ banner.svg, me.png, neural-net.svg, training-log.svg ║
+     ║         + .github/workflows/snake.yml                                ║
      ╚══════════════════════════════════════════════════════════════════════╝ -->
 
 <!-- 👀 Reading the source code of a README? Respect. You're one of us. -->
@@ -10,7 +11,7 @@
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=2" alt="Jatin Prakash" width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=2" alt="Jatin Prakash" width="100%">
 </p>
 
 <h3 align="center">
@@ -61,16 +62,9 @@ jatin@geu:~$ neofetch
                      Location .. Dehradun, India 🇮🇳
 ```
 
-```typescript
-const jatin = {
-  alias: "jatin0765",
-  role: "B.Tech CSE Student · Aspiring ML Engineer",
-  university: "Graphic Era Deemed University",
-  currentlyLearning: ["Machine Learning", "Explainable AI (SHAP, Grad-CAM)", "Data storytelling"],
-  askMeAbout: ["Python", "ML basics", "Data visualization", "Git & GitHub"],
-  motto: "Break it. Fix it. Visualize it. Repeat.",
-} as const;
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/training-log.svg" alt="Animated model training log" width="75%">
+</p>
 
 <!-- ═══════════════════════ 4. ABOUT ME ═══════════════════════ -->
 
@@ -93,6 +87,10 @@ const jatin = {
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg" alt="Animated neural network" width="75%">
+</p>
 
 <!-- ═══════════════════ 5. ROADMAP (diff-coloured) ═══════════════════ -->
 
@@ -216,38 +214,6 @@ drwxr-xr-x  classified/     # 🔒 something big is compiling...
 jatin@geu:~/projects$ git status
 On branch main — new drops incoming, stay tuned 👀
 ```
-
-<!--
-  WHEN YOU HAVE REPOS: delete the terminal block above, then uncomment this grid
-  and replace REPO_NAME_1 ... REPO_NAME_4 with your repository names.
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/jatin0765/REPO_NAME_1">
-        <img alt="REPO_NAME_1" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_1&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/jatin0765/REPO_NAME_2">
-        <img alt="REPO_NAME_2" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_2&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/jatin0765/REPO_NAME_3">
-        <img alt="REPO_NAME_3" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_3&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/jatin0765/REPO_NAME_4">
-        <img alt="REPO_NAME_4" src="https://github-readme-stats.vercel.app/api/pin/?username=jatin0765&repo=REPO_NAME_4&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=9BE9A8&icon_color=26A641&border_radius=10">
-      </a>
-    </td>
-  </tr>
-</table>
--->
 
 <!-- ═══════════════════ 10. SECRET FILE (easter egg) ═══════════════════ -->
 
