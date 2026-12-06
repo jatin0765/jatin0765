@@ -44,7 +44,6 @@
 <p align="center">
   <img alt="SSH login animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=600&color=39D353&background=0D1117&multiline=true&repeat=false&width=520&height=140&lines=%24+ssh+guest%40jatin0765;%5B%E2%9C%93%5D+Connection+established;%5B%E2%9C%93%5D+Bypassing+firewall...+just+kidding;%5B%E2%9C%93%5D+Loading+modules%3A+numpy%2C+pandas%2C+torch;%5B!%5D+Access+granted.+Welcome%2C+visitor.">
 </p>
-
 <!-- ═══════════════ 3. NEOFETCH (photo + info, one card) ═══════════════ -->
 <h4 align="center">💻 ~/whoami</h4>
 
