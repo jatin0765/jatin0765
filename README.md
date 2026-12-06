@@ -11,7 +11,7 @@
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=3" alt="Jatin Prakash" width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=4" alt="Jatin Prakash" width="100%">
 </p>
 
 <h3 align="center">
