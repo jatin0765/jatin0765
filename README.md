@@ -11,7 +11,7 @@
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=4" alt="Jatin Prakash" width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=8" alt="Jatin Prakash" width="100%">
 </p>
 
 <h3 align="center">
@@ -144,6 +144,7 @@ drwxr-xr-x  classified/     # 🔒 something big is compiling...
 jatin@geu:~/projects$ git status
 On branch main — new drops incoming, stay tuned 👀
 ```
+
 
 <!-- ═══════════════════ 10. SECRET FILE (easter egg) ═══════════════════ -->
 
