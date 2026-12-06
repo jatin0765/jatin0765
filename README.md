@@ -249,15 +249,7 @@ On branch main — new drops incoming, stay tuned 👀
   <i>"Talk is cheap. Show me the code."</i><br>
   <sub>— Linus Torvalds</sub>
 </p>
-
 <p align="center">
-  <a href="https://github.com/jatin0765">
-    <img alt="exit 0" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3000&pause=1500&color=26A641&center=true&vCenter=true&width=380&height=26&lines=%24+echo+%22Thanks+for+visiting%21%22;%24+exit+0">
-  </a>
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/footer.svg" alt="Session closed. Thanks for visiting." width="100%">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,50:0E4429,100:0D1117&height=120&section=footer&animation=twinkling">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,50:26A641,100:9BE9A8&height=120&section=footer&animation=twinkling">
-  <img alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,100:0D1117&height=120&section=footer&animation=twinkling" width="100%">
-</picture>
