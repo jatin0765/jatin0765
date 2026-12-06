@@ -181,7 +181,18 @@ On branch main — new drops incoming, stay tuned 👀
 
 </details>
 
-<!-- ═══════════════════════ 11. CONNECT ═══════════════════════ -->
+<!-- ═══════════════════ 11. ACHIEVEMENTS ═══════════════════ -->
+
+<!-- Official GitHub badge images, shown bigger. Add only badges you have actually earned. -->
+
+<h4 align="center">🏆 ./achievements --unlocked</h4>
+
+<p align="center">
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="100" alt="YOLO" title="YOLO">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="100" alt="Quickdraw" title="Quickdraw">
+</p>
+
+<!-- ═══════════════════════ 12. CONNECT ═══════════════════════ -->
 
 <h4 align="center">🤝 ping jatin</h4>
 
@@ -195,7 +206,7 @@ On branch main — new drops incoming, stay tuned 👀
   <a href="mailto:[YOUR_EMAIL]"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" title="Email"></a>
 </p>
 
-<!-- ═══════════════════════ 12. FOOTER ═══════════════════════ -->
+<!-- ═══════════════════════ 13. FOOTER ═══════════════════════ -->
 
 <p align="center">
   <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:39D353,100:0D1117&height=2">
