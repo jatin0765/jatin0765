@@ -120,7 +120,7 @@
 <h4 align="center">📊 git log --stats</h4>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/analytics.svg?v=2" alt="GitHub stats: contributions, streaks, languages" width="100%">
+   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/analytics.svg?v=20" alt="GitHub stats: contributions, streaks, languages" width="100%">
 </p>
 
 <!-- ═══════════════ 8. 3D SNAKE (eats contribution days) ═══════════════ -->
