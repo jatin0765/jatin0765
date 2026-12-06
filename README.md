@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://github.com/jatin0765">
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=39D353&center=true&vCenter=true&width=560&height=36&lines=%3E_+B.Tech+CSE+%40+Graphic+Era+University;%3E_+Machine+Learning+%C3%97+Data+Visualization;%3E_+Teaching+machines+to+see+patterns+%F0%9F%A7%A0;%3E_+git+commit+-m+%22it+works%2C+don%27t+touch+it%22">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=900&color=F85149&center=true&vCenter=true&width=560&height=36&lines=%3E_+Competitive+Programmer+%E2%9A%94%EF%B8%8F;%3E_+B.Tech+CSE+%40+Graphic+Era+University;%3E_+C%2B%2B+%C2%B7+DSA+%C2%B7+LeetCode;%3E_+Turning+WA+into+AC%2C+one+submit+at+a+time;%3E_+Exploring+Machine+Learning+on+the+side+%F0%9F%A7%A0">
   </a>
 </p>
 
@@ -203,3 +203,4 @@ On branch main — new drops incoming, stay tuned 👀
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/footer.svg" alt="Session closed. Thanks for visiting." width="100%">
+</p>
