@@ -2,7 +2,7 @@
      ║  JATIN PRAKASH · github.com/jatin0765 · profile README v6.0         ║
      ║  Palette: #39D353 · #26A641 · #9BE9A8 | red accent #F85149          ║
      ║  bg #0D1117 · #161B22                                               ║
-     ║  Needs: assets/ banner, me.png, neural-net, ssh, footer (.svg)       ║
+     ║  Needs: assets/ banner, whoami, neural-net, ssh, footer (.svg)       ║
      ║         + .github/workflows/snake.yml                                ║
      ╚══════════════════════════════════════════════════════════════════════╝ -->
 
@@ -25,43 +25,18 @@
   </a>
 </p>
 
-<!-- ═══════════════ 2. NEOFETCH (photo + info, one card) ═══════════════ -->
+<!-- ═══════════════ 2. WHOAMI CARD (pitch-black SVG) + LIVE BADGES ═══════════════ -->
 
-<h4 align="center">💻 ~/whoami</h4>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/whoami.svg?v=3" alt="Jatin Prakash - B.Tech CSE @ Graphic Era, learning Machine Learning. Open to internships." width="100%">
+</p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="32%" align="center" valign="middle">
-      <p align="left"><img alt="Open to internships" src="https://img.shields.io/badge/🟢_OPEN_TO_INTERNSHIPS-161B22?style=for-the-badge"></p>
-      <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/me.png" width="170" alt="Jatin Prakash">
-      <p><a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/📄_RESUME-39D353?style=for-the-badge&labelColor=161B22"></a></p>
-      <p><a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161B22&color=238636"></a></p>
-      <p><a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=161B22&color=F85149"></a></p>
-      <p><img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22"></p>
-    </td>
-    <td width="68%" valign="middle">
-
-```bash
-jatin@geu:~$ neofetch
-
-jatin@dehradun
-──────────────────────────────────────
-OS .......... B.Tech CSE (Student v4.0)
-Host ........ Graphic Era Deemed University
-Kernel ...... Machine Learning
-Shell ....... Python + curiosity
-Learning .... ML · Model viz · Explainable AI
-Project ..... 🔒 classified, dropping soon...
-Open to ..... ML internships · OSS · hackathons
-Uptime ...... 24/7 (powered by chai ☕)
-Location .... Dehradun, India
-Fun fact .... 90% of my code is mine, the other
-              90% is from Stack Overflow.
-```
-
-</td>
-  </tr>
-</table>
+<p align="center">
+  <a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/📄_RESUME-39D353?style=for-the-badge&labelColor=161B22"></a>
+  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161B22&color=238636"></a>
+  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=161B22&color=F85149"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22">
+</p>
 
 <!-- ═══════════════════ 3. SSH INTRO (animated) ═══════════════════ -->
 
