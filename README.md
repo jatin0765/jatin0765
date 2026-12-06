@@ -2,7 +2,7 @@
      ║  JATIN PRAKASH · github.com/jatin0765 · profile README v6.0         ║
      ║  Palette: #39D353 · #26A641 · #9BE9A8 | red accent #F85149          ║
      ║  bg #0D1117 · #161B22                                               ║
-     ║  Needs: assets/ banner.svg, me.png, neural-net.svg, training-log.svg ║
+     ║  Needs: assets/ banner.svg, me.png, neural-net.svg, footer.svg       ║
      ║         + .github/workflows/snake.yml                                ║
      ╚══════════════════════════════════════════════════════════════════════╝ -->
 
@@ -25,26 +25,8 @@
   </a>
 </p>
 
-<!-- Status bar: edit these to match what you're actually open to. -->
-<p align="center">
-  <code>🟢 open to internships</code>&nbsp;
-  <code>🧠 ML × Data Viz</code>&nbsp;
-  <code>📍 Dehradun, IN</code>
-</p>
+<!-- ═══════════════ 2. NEOFETCH (photo + info, one card) ═══════════════ -->
 
-<p align="center">
-  <a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/📄_Resume-39D353?style=for-the-badge&labelColor=161B22"></a>
-  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161B22&color=238636"></a>
-  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=161B22&color=F85149"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22">
-</p>
-
-<!-- ═══════════════════ 2. SSH INTRO (animated) ═══════════════════ -->
-
-<p align="center">
-  <img alt="SSH login animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=600&color=39D353&background=0D1117&multiline=true&repeat=false&width=520&height=140&lines=%24+ssh+guest%40jatin0765;%5B%E2%9C%93%5D+Connection+established;%5B%E2%9C%93%5D+Bypassing+firewall...+just+kidding;%5B%E2%9C%93%5D+Loading+modules%3A+numpy%2C+pandas%2C+torch;%5B!%5D+Access+granted.+Welcome%2C+visitor.">
-</p>
-<!-- ═══════════════ 3. NEOFETCH (photo + info, one card) ═══════════════ -->
 <h4 align="center">💻 ~/whoami</h4>
 
 <table align="center" width="100%">
@@ -65,7 +47,7 @@ Kernel ...... Machine Learning
 Shell ....... Python + curiosity
 Learning .... ML · Model viz · Explainable AI
 Project ..... 🔒 classified, dropping soon...
-Looking for . ML internships · OSS · hackathons
+Open to ..... ML internships · OSS · hackathons
 Uptime ...... 24/7 (powered by chai ☕)
 Location .... Dehradun, India
 Fun fact .... 90% of my code is mine, the other
@@ -76,13 +58,35 @@ Fun fact .... 90% of my code is mine, the other
   </tr>
 </table>
 
-<!-- ═══════════════ 4. ML ANIMATIONS (training log + neural net) ═══════════════ -->
+<!-- ═══════════════════ 3. STATUS + BADGES ═══════════════════ -->
+
+<!-- Status bar: edit these to match what you're actually open to. -->
+<p align="center">
+  <code>🟢 open to internships</code>&nbsp;
+  <code>🧠 ML × Data Viz</code>&nbsp;
+  <code>📍 Dehradun, IN</code>
+</p>
+
+<p align="center">
+  <a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/📄_Resume-39D353?style=for-the-badge&labelColor=161B22"></a>
+  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161B22&color=238636"></a>
+  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=161B22&color=F85149"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22">
+</p>
+
+<!-- ═══════════════════ 4. SSH INTRO (animated) ═══════════════════ -->
+
+<p align="center">
+  <img alt="SSH login animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=600&color=39D353&background=0D1117&multiline=true&repeat=false&width=520&height=140&lines=%24+ssh+guest%40jatin0765;%5B%E2%9C%93%5D+Connection+established;%5B%E2%9C%93%5D+Bypassing+firewall...+just+kidding;%5B%E2%9C%93%5D+Loading+modules%3A+numpy%2C+pandas%2C+torch;%5B!%5D+Access+granted.+Welcome%2C+visitor.">
+</p>
+
+<!-- ═══════════════ 5. NEURAL NET ANIMATION ═══════════════ -->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg" alt="Animated neural network" width="75%">
 </p>
 
-<!-- ═══════════════════ 5. ROADMAP (diff-coloured) ═══════════════════ -->
+<!-- ═══════════════════ 6. ROADMAP (diff-coloured) ═══════════════════ -->
 
 <!--
   GitHub colours "diff" blocks: lines starting with + are GREEN, - are RED,
@@ -104,7 +108,7 @@ Fun fact .... 90% of my code is mine, the other
 - [ ] Deploying models (FastAPI + Docker)
 ```
 
-<!-- ═══════════════════════ 6. TECH STACK ═══════════════════════ -->
+<!-- ═══════════════════════ 7. TECH STACK ═══════════════════════ -->
 
 <!-- Each icon is its own small image (32px). Delete any <img> for a tool you don't actually use. -->
 
@@ -157,7 +161,7 @@ Fun fact .... 90% of my code is mine, the other
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman">
 </p>
 
-<!-- ═════════════════════ 7. GITHUB ANALYTICS ═════════════════════ -->
+<!-- ═════════════════════ 8. GITHUB ANALYTICS ═════════════════════ -->
 
 <!--
   stats.svg and top-langs.svg are generated by .github/workflows/snake.yml
@@ -179,7 +183,7 @@ Fun fact .... 90% of my code is mine, the other
   <img alt="Top languages" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/top-langs.svg" height="165">
 </p>
 
-<!-- ═══════════════ 8. CONTRIBUTION CALENDAR (SNAKE) ═══════════════ -->
+<!-- ═══════════════ 9. CONTRIBUTION CALENDAR (SNAKE) ═══════════════ -->
 
 <!-- Needs .github/workflows/snake.yml. Runs every 12 hours, or: Actions -> Generate Snake -> Run workflow. -->
 
@@ -193,7 +197,7 @@ Fun fact .... 90% of my code is mine, the other
   </picture>
 </p>
 
-<!-- ═══════════════════ 9. FEATURED PROJECTS ═══════════════════ -->
+<!-- ═══════════════════ 10. FEATURED PROJECTS ═══════════════════ -->
 
 <h4 align="center">🚀 ls ~/projects</h4>
 
@@ -205,7 +209,7 @@ jatin@geu:~/projects$ git status
 On branch main — new drops incoming, stay tuned 👀
 ```
 
-<!-- ═══════════════════ 10. SECRET FILE (easter egg) ═══════════════════ -->
+<!-- ═══════════════════ 11. SECRET FILE (easter egg) ═══════════════════ -->
 
 <!-- Edit the lines inside the code block to your own hot takes. -->
 
@@ -225,7 +229,7 @@ On branch main — new drops incoming, stay tuned 👀
 
 </details>
 
-<!-- ═══════════════════════ 11. CONNECT ═══════════════════════ -->
+<!-- ═══════════════════════ 12. CONNECT ═══════════════════════ -->
 
 <h4 align="center">🤝 ping jatin</h4>
 
@@ -239,7 +243,7 @@ On branch main — new drops incoming, stay tuned 👀
   <a href="mailto:[YOUR_EMAIL]"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-<!-- ═══════════════════════ 12. FOOTER ═══════════════════════ -->
+<!-- ═══════════════════════ 13. FOOTER ═══════════════════════ -->
 
 <p align="center">
   <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:39D353,100:0D1117&height=2">
@@ -249,7 +253,7 @@ On branch main — new drops incoming, stay tuned 👀
   <i>"Talk is cheap. Show me the code."</i><br>
   <sub>— Linus Torvalds</sub>
 </p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/footer.svg" alt="Session closed. Thanks for visiting." width="100%">
 </p>
-
