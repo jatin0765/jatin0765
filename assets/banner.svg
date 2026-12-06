@@ -2,23 +2,23 @@
 <style>
 text{font-family:'Fira Code',Consolas,'Courier New',monospace}
 .c{fill:currentColor;stroke:currentColor;stroke-width:3;stroke-linejoin:round}
-.t{color:#F85149;animation:pulse 2.6s ease-in-out infinite}
-@keyframes pulse{0%,100%{color:#F85149}50%{color:#FF7B72}}
+.t{color:#FF3B3B;filter:drop-shadow(0 0 3px #FF2020);animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{color:#FF3B3B}50%{color:#FF6A6A}}
 .b{animation:tw 4s ease-in-out infinite}
 .d1{animation-duration:3.1s;animation-delay:-.6s}.d2{animation-duration:4.7s;animation-delay:-2.1s}
 .d3{animation-duration:3.7s;animation-delay:-1.3s}.d4{animation-duration:5.3s;animation-delay:-3.4s}
-@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.6}}
 .beam{animation:sweep 5s linear infinite}
 @keyframes sweep{from{transform:translateX(-120px)}to{transform:translateX(1000px)}}
 .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 </style>
 <defs>
-<pattern id="g" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="10" height="10" rx="2.5" fill="#161B22"/></pattern>
-<linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#39D353" stop-opacity="0"/><stop offset=".5" stop-color="#39D353" stop-opacity=".22"/><stop offset="1" stop-color="#39D353" stop-opacity="0"/></linearGradient>
+<pattern id="g" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="10" height="10" rx="2.5" fill="#0B0E13"/></pattern>
+<linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#39D353" stop-opacity="0"/><stop offset=".5" stop-color="#39D353" stop-opacity=".16"/><stop offset="1" stop-color="#39D353" stop-opacity="0"/></linearGradient>
 </defs>
-<rect width="1000" height="272" rx="12" fill="#0D1117" stroke="#39D353" stroke-opacity=".45"/>
-<path d="M0 12a12 12 0 0 1 12-12h976a12 12 0 0 1 12 12v20H0z" fill="#161B22"/>
+<rect width="1000" height="272" rx="12" fill="#000" stroke="#39D353" stroke-opacity=".45"/>
+<path d="M0 12a12 12 0 0 1 12-12h976a12 12 0 0 1 12 12v20H0z" fill="#0D1117"/>
 <circle cx="22" cy="16" r="5" fill="#39D353"/><circle cx="42" cy="16" r="5" fill="#26A641"/><circle cx="62" cy="16" r="5" fill="#9BE9A8"/>
 <text x="500" y="21" text-anchor="middle" font-size="13" fill="#9BE9A8">jatin@geu: ~/banner.exe</text>
 <rect x="1" y="44" width="998" height="192" fill="url(#g)"/>
