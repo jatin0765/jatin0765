@@ -31,12 +31,15 @@
 
 <table align="center" width="100%">
   <tr>
-    <td width="30%" align="center" valign="top">
-      <p align="left"><code>🟢 open to internships</code></p>
-      <br>
-      <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/me.png" width="180" alt="Jatin Prakash">
+    <td width="32%" align="center" valign="middle">
+      <p align="left"><img alt="Open to internships" src="https://img.shields.io/badge/🟢_OPEN_TO_INTERNSHIPS-161B22?style=for-the-badge"></p>
+      <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/me.png" width="170" alt="Jatin Prakash">
+      <p><a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/📄_RESUME-39D353?style=for-the-badge&labelColor=161B22"></a></p>
+      <p><a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161B22&color=238636"></a></p>
+      <p><a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=161B22&color=F85149"></a></p>
+      <p><img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22"></p>
     </td>
-    <td width="70%" valign="middle">
+    <td width="68%" valign="middle">
 
 ```bash
 jatin@geu:~$ neofetch
@@ -60,28 +63,19 @@ Fun fact .... 90% of my code is mine, the other
   </tr>
 </table>
 
-<!-- ═══════════════════ 3. BADGES ═══════════════════ -->
-
-<p align="center">
-  <a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/📄_Resume-39D353?style=for-the-badge&labelColor=161B22"></a>
-  <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=161B22&color=238636"></a>
-  <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=161B22&color=F85149"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jatin0765&label=Profile%20Views&style=for-the-badge&color=238636&labelColor=161B22">
-</p>
-
-<!-- ═══════════════════ 4. SSH INTRO (animated) ═══════════════════ -->
+<!-- ═══════════════════ 3. SSH INTRO (animated) ═══════════════════ -->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/ssh.svg" alt="ssh guest@jatin0765 - Access granted. Welcome, visitor." width="100%">
 </p>
 
-<!-- ═══════════════ 5. NEURAL NET ANIMATION ═══════════════ -->
+<!-- ═══════════════ 4. NEURAL NET ANIMATION ═══════════════ -->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg" alt="Animated neural network" width="75%">
 </p>
 
-<!-- ═══════════════════ 6. ROADMAP (diff-coloured) ═══════════════════ -->
+<!-- ═══════════════════ 5. ROADMAP (diff-coloured) ═══════════════════ -->
 
 <!--
   GitHub colours "diff" blocks: lines starting with + are GREEN, - are RED,
@@ -103,7 +97,7 @@ Fun fact .... 90% of my code is mine, the other
 - [ ] Deploying models (FastAPI + Docker)
 ```
 
-<!-- ═══════════════════════ 7. TECH STACK ═══════════════════════ -->
+<!-- ═══════════════════════ 6. TECH STACK ═══════════════════════ -->
 
 <!-- Each icon is its own small image (32px). Delete any <img> for a tool you don't actually use. -->
 
@@ -142,3 +136,113 @@ Fun fact .... 90% of my code is mine, the other
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" title="Node.js">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="32" height="32" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="32" height="32" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL">
+</p>
+
+<p align="center"><code>tools & devops</code></p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" title="VS Code">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="32" height="32" alt="Postman" title="Postman">
+</p>
+
+<!-- ═════════════════════ 7. GITHUB ANALYTICS ═════════════════════ -->
+
+<!--
+  stats.svg and top-langs.svg are generated by .github/workflows/snake.yml
+  (same workflow as the snake) and published to the "output" branch.
+-->
+
+<h4 align="center">📊 git log --stats</h4>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=9BE9A8&currStreakNum=FFFFFF&sideLabels=26A641&sideNums=FFFFFF&dates=9BE9A8">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=F6FFF8&ring=26A641&fire=F85149&currStreakLabel=26A641&currStreakNum=222222&sideLabels=26A641&sideNums=222222&dates=26A641">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=9BE9A8&currStreakNum=FFFFFF&sideLabels=26A641&sideNums=FFFFFF&dates=9BE9A8">
+  </picture>
+</p>
+
+<p align="center">
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/stats.svg" height="165">&nbsp;
+  <img alt="Top languages" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/top-langs.svg" height="165">
+</p>
+
+<!-- ═══════════════ 8. CONTRIBUTION CALENDAR (SNAKE) ═══════════════ -->
+
+<!-- Needs .github/workflows/snake.yml. Runs every 12 hours, or: Actions -> Generate Snake -> Run workflow. -->
+
+<h4 align="center">🐍 ./snake --eat-commits</h4>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jatin0765/jatin0765/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jatin0765/jatin0765/output/github-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/github-snake-dark.svg" width="100%">
+  </picture>
+</p>
+
+<!-- ═══════════════════ 9. FEATURED PROJECTS ═══════════════════ -->
+
+<h4 align="center">🚀 ls ~/projects</h4>
+
+```bash
+jatin@geu:~/projects$ ls -la
+total 0
+drwxr-xr-x  classified/     # 🔒 something big is compiling...
+jatin@geu:~/projects$ git status
+On branch main — new drops incoming, stay tuned 👀
+```
+
+<!-- ═══════════════════ 10. SECRET FILE (easter egg) ═══════════════════ -->
+
+<!-- Edit the lines inside the code block to your own hot takes. -->
+
+<details>
+<summary><b>🔐 ./decrypt secret.txt</b> &nbsp;<sub>(click if you dare)</sub></summary>
+<br>
+
+```bash
+[*] Decrypting secret.txt ......... ██████████ 100%
+[*] Integrity check ............... passed
+
+> Dark mode over everything.
+> "It works on my machine" is a valid deployment strategy.
+> Bugs fixed today: 3 · Bugs created today: 5
+> If you read this far, we should probably build something together.
+```
+
+</details>
+
+<!-- ═══════════════════════ 11. CONNECT ═══════════════════════ -->
+
+<h4 align="center">🤝 ping jatin</h4>
+
+<!-- Brand-colour badges. Delete any line you don't use. Replace the [PLACEHOLDERS] in the links. -->
+<p align="center">
+  <a href="https://linkedin.com/in/[YOUR_LINKEDIN]"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/[YOUR_X_HANDLE]"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://instagram.com/[YOUR_INSTAGRAM]"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://tiktok.com/@[YOUR_TIKTOK]"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://youtube.com/@[YOUR_YOUTUBE]"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="mailto:[YOUR_EMAIL]"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+<!-- ═══════════════════════ 12. FOOTER ═══════════════════════ -->
+
+<p align="center">
+  <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:39D353,100:0D1117&height=2">
+</p>
+
+<p align="center">
+  <i>"Talk is cheap. Show me the code."</i><br>
+  <sub>— Linus Torvalds</sub>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/footer.svg" alt="Session closed. Thanks for visiting." width="100%">
+</p>
