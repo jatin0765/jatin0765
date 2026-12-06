@@ -81,10 +81,6 @@ Fun fact .... 90% of my code is mine, the other
 <!-- ═══════════════ 4. ML ANIMATIONS (training log + neural net) ═══════════════ -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/training-log.svg" alt="Animated model training log" width="75%">
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg" alt="Animated neural network" width="75%">
 </p>
 
