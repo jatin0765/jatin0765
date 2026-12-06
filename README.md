@@ -130,7 +130,7 @@
 <h4 align="center">🐍 ./snake --eat-commits</h4>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/snake3d.svg?v=2" alt="3D snake eating contribution days" width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/snake3d.svg?v=7" alt="3D snake eating contribution days" width="100%">
 </p>
 
 <!-- ═══════════════════ 9. FEATURED PROJECTS ═══════════════════ -->
