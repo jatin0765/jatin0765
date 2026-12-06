@@ -41,7 +41,7 @@
 <!-- ═══════════════════ 3. SSH INTRO (animated) ═══════════════════ -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/ssh.svg" alt="ssh guest@jatin0765 - Access granted. Welcome, visitor." width="100%">
+    <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg?v=6" alt="Animated neural network" width="100%">
 </p>
 
 <!-- ═══════════════ 4. NEURAL NET ANIMATION ═══════════════ -->
