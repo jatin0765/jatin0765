@@ -28,21 +28,124 @@ jobs:
             dist/github-snake.svg?color_snake=#F85149&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#F85149
 
-      - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: "username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=E6EDF3&icon_color=39D353&ring_color=F85149"
-          path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=E6EDF3"
-          path: dist/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate analytics card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          OUT: dist/analytics.svg
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, random, urllib.request, datetime as dt
+          USER = os.environ.get("USERNAME", "jatin0765")
+          TOKEN = os.environ.get("GITHUB_TOKEN", "")
+          OUT = os.environ.get("OUT", "dist/analytics.svg")
+          Q = """query($login:String!){user(login:$login){name login
+          contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions
+          contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}
+          followers{totalCount}
+          repositories(first:100,ownerAffiliations:OWNER,isFork:false){nodes{stargazerCount
+          languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}"""
+          def fetch():
+              if os.environ.get("FAKE"):
+                  return json.load(open("fake.json"))
+              req = urllib.request.Request("https://api.github.com/graphql",
+                  data=json.dumps({"query": Q, "variables": {"login": USER}}).encode(),
+                  headers={"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json", "User-Agent": "analytics-card"})
+              return json.load(urllib.request.urlopen(req))["data"]["user"]
+          u = fetch()
+          cc = u["contributionsCollection"]; cal = cc["contributionCalendar"]
+          days = [d for w in cal["weeks"] for d in w["contributionDays"]]
+          days.sort(key=lambda d: d["date"])
+          # streaks
+          longest = cur = 0; run = 0; ls = le = None; rs = None
+          for d in days:
+              if d["contributionCount"] > 0:
+                  if run == 0: rs = d["date"]
+                  run += 1
+                  if run > longest: longest, ls, le = run, rs, d["date"]
+              else:
+                  run = 0
+          i = len(days) - 1
+          if i >= 0 and days[i]["contributionCount"] == 0: i -= 1   # today may still be empty
+          cs = ce = None
+          while i >= 0 and days[i]["contributionCount"] > 0:
+              cur += 1; cs = days[i]["date"]; ce = ce or days[i]["date"]; i -= 1
+          def fmt(a, b):
+              if not a: return "—"
+              f = lambda s: dt.date.fromisoformat(s).strftime("%b %-d")
+              return f(a) if a == b else f"{f(a)} – {f(b)}"
+          stars = sum(r["stargazerCount"] for r in u["repositories"]["nodes"])
+          langs = {}
+          for r in u["repositories"]["nodes"]:
+              for e in r["languages"]["edges"]:
+                  n = e["node"]["name"]; langs.setdefault(n, [0, e["node"]["color"] or "#8B949E"]); langs[n][0] += e["size"]
+          top = sorted(langs.items(), key=lambda x: -x[1][0])[:6]
+          tot = sum(v[0] for _, v in top) or 1
+          first = days[0]["date"] if days else ""
+          W, H = 1000, 380
+          M = 'font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif"'
+          o = []
+          # faint red rain
+          random.seed(7)
+          css = ['.rn text{writing-mode:vertical-rl;text-orientation:upright;font-family:Consolas,"Courier New",monospace;font-size:13px;letter-spacing:2px;font-weight:600}']
+          rain = []
+          g = "0123456789ABCDEF{}[]/*+=#$%@"
+          for k, x in enumerate(range(12, W, 20)):
+              s = "".join(random.choice(g) for _ in range(10)); du = random.uniform(7, 13); dl = -random.uniform(0, du)
+              css.append(f".r{k}{{animation:fall {du:.1f}s linear {dl:.1f}s infinite}}")
+              q = random.choice([.6, .8, 1])
+              rain.append(f'<g class="r{k}"><text x="{x}" y="0" opacity="{.05*q:.2f}">{s[:4]}</text><text x="{x}" y="68" opacity="{.10*q:.2f}">{s[4:7]}</text><text x="{x}" y="119" opacity="{.16*q:.2f}">{s[7:9]}</text><text x="{x}" y="153" fill="#FF7B72" opacity="{.22*q:.2f}">{s[9]}</text></g>')
+          css.append("@keyframes fall{from{transform:translateY(-180px)}to{transform:translateY(370px)}}")
+          css.append(".ring{stroke-dasharray:252;animation:ring 1.6s ease-out forwards}@keyframes ring{from{stroke-dashoffset:252}to{stroke-dashoffset:0}}")
+          o.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="GitHub stats for {USER}">')
+          o.append("<style>" + "".join(css) + "</style>")
+          o.append(f'<defs><clipPath id="cp"><rect x="1" y="32" width="{W-2}" height="{H-33}" rx="11"/></clipPath></defs>')
+          o.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="12" fill="#000"/>')
+          o.append(f'<g clip-path="url(#cp)"><g class="rn" fill="#DA3633">' + "".join(rain) + "</g></g>")
+          o.append(f'<path d="M1 13a12 12 0 0 1 12-12h{W-26}a12 12 0 0 1 12 12v19H1z" fill="#0D1117"/>')
+          o.append('<circle cx="22" cy="16" r="5" fill="#39D353"/><circle cx="42" cy="16" r="5" fill="#26A641"/><circle cx="62" cy="16" r="5" fill="#9BE9A8"/>')
+          o.append(f'<text x="{W/2:g}" y="21" text-anchor="middle" font-size="13" font-family="Consolas,Courier New,monospace" fill="#9BE9A8">jatin@geu: ~/git log --stats</text>')
+          # top row
+          cx = [200, 500, 800]
+          o.append(f'<text x="{cx[0]}" y="98" text-anchor="middle" font-size="34" font-weight="700" {M} fill="#FFFFFF">{cal["totalContributions"]}</text>')
+          o.append(f'<text x="{cx[0]}" y="128" text-anchor="middle" font-size="15" {M} fill="#E6EDF3">Contributions (last year)</text>')
+          o.append(f'<text x="{cx[0]}" y="152" text-anchor="middle" font-size="12" {M} fill="#8B949E">{fmt(first, days[-1]["date"]) if days else ""}</text>')
+          o.append(f'<line x1="350" y1="56" x2="350" y2="168" stroke="#30363D"/><line x1="650" y1="56" x2="650" y2="168" stroke="#30363D"/>')
+          o.append(f'<circle cx="{cx[1]}" cy="94" r="40" fill="none" stroke="#0E4429" stroke-width="6"/>')
+          o.append(f'<circle class="ring" cx="{cx[1]}" cy="94" r="40" fill="none" stroke="#39D353" stroke-width="6" transform="rotate(-90 {cx[1]} 94)"/>')
+          o.append(f'<path d="M{cx[1]} 42c4 6 9 9 9 16a9 9 0 0 1-18 0c0-4 2-6 4-8 0 3 1 5 3 5-1-5 1-9 2-13z" fill="#F85149"/>')
+          o.append(f'<text x="{cx[1]}" y="106" text-anchor="middle" font-size="32" font-weight="700" {M} fill="#FFFFFF">{cur}</text>')
+          o.append(f'<text x="{cx[1]}" y="156" text-anchor="middle" font-size="15" font-weight="700" {M} fill="#39D353">Current Streak</text>')
+          o.append(f'<text x="{cx[1]}" y="176" text-anchor="middle" font-size="12" {M} fill="#8B949E">{fmt(cs, ce)}</text>')
+          o.append(f'<text x="{cx[2]}" y="98" text-anchor="middle" font-size="34" font-weight="700" {M} fill="#FFFFFF">{longest}</text>')
+          o.append(f'<text x="{cx[2]}" y="128" text-anchor="middle" font-size="15" {M} fill="#E6EDF3">Longest Streak</text>')
+          o.append(f'<text x="{cx[2]}" y="152" text-anchor="middle" font-size="12" {M} fill="#8B949E">{fmt(ls, le)}</text>')
+          o.append(f'<line x1="40" y1="198" x2="{W-40}" y2="198" stroke="#21262D"/>')
+          # bottom left stats
+          o.append(f'<text x="70" y="232" font-size="16" font-weight="700" {M} fill="#39D353">GitHub Stats</text>')
+          rows = [("Total Stars Earned", stars), ("Commits (last year)", cc["totalCommitContributions"]), ("Pull Requests", cc["totalPullRequestContributions"]), ("Issues", cc["totalIssueContributions"]), ("Followers", u["followers"]["totalCount"])]
+          for k, (lab, val) in enumerate(rows):
+              y = 260 + k * 22
+              o.append(f'<rect x="70" y="{y-9}" width="8" height="8" rx="2" fill="{"#F85149" if k%2 else "#39D353"}"/>')
+              o.append(f'<text x="88" y="{y}" font-size="13.5" {M} fill="#E6EDF3">{lab}</text>')
+              o.append(f'<text x="360" y="{y}" text-anchor="end" font-size="13.5" font-weight="700" {M} fill="#FFFFFF">{val}</text>')
+          # bottom right languages
+          o.append(f'<text x="520" y="232" font-size="16" font-weight="700" {M} fill="#39D353">Most Used Languages</text>')
+          bx, bw = 520, 420; x = bx
+          o.append(f'<clipPath id="bar"><rect x="{bx}" y="246" width="{bw}" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">')
+          for n, (sz, col) in top:
+              w = bw * sz / tot; o.append(f'<rect x="{x:.1f}" y="246" width="{w+0.5:.1f}" height="10" fill="{col}"/>'); x += w
+          o.append("</g>")
+          for k, (n, (sz, col)) in enumerate(top):
+              lx = bx + (k % 2) * 210; ly = 284 + (k // 2) * 24
+              o.append(f'<circle cx="{lx+5}" cy="{ly-4}" r="5" fill="{col}"/>')
+              o.append(f'<text x="{lx+16}" y="{ly}" font-size="13" {M} fill="#E6EDF3">{n} <tspan fill="#8B949E">{100*sz/tot:.1f}%</tspan></text>')
+          o.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="12" fill="none" stroke="#39D353" stroke-opacity=".45"/>')
+          o.append("</svg>")
+          os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
+          open(OUT, "w").write("\n".join(o))
+          print("wrote", OUT, "| contributions", cal["totalContributions"], "| streak", cur, longest)
+          PYEOF
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
