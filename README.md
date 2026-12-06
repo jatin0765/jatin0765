@@ -46,7 +46,6 @@
 </p>
 
 <!-- ═══════════════ 3. NEOFETCH (photo + info, one card) ═══════════════ -->
-
 <h4 align="center">💻 ~/whoami</h4>
 
 <table align="center" width="100%">
