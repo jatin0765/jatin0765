@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/📄_RESUME-39D353?style=for-the-badge&labelColor=161B22"></a>
+  <a href="[YOUR_RESUME_LINK]"><img alt="Resume" src="https://img.shields.io/badge/RESUME-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlEMzUzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOHoiLz48cGF0aCBkPSJNMTQgMnY2aDZNOCAxM2g4TTggMTdoNSIvPjwvc3ZnPg%3D%3D"></a>
   <a href="https://github.com/jatin0765?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/jatin0765?style=for-the-badge&label=FOLLOWERS&labelColor=000000&color=000000&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5RDM1MyI%2BPGNpcmNsZSBjeD0iOSIgY3k9IjcuNSIgcj0iMy41Ii8%2BPHBhdGggZD0iTTIgMjBjMC0zLjkgMy4xLTcgNy03czcgMy4xIDcgN3oiLz48Y2lyY2xlIGN4PSIxNyIgY3k9IjguNSIgcj0iMi44Ii8%2BPHBhdGggZD0iTTE1LjUgMTMuMmMzLjYtLjQgNi41IDIuNiA2LjUgNi44aC00LjVjMC0yLjYtLjgtNS0yLTYuOHoiLz48L3N2Zz4%3D"></a>
   <a href="https://github.com/jatin0765/jatin0765/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jatin0765/jatin0765?style=for-the-badge&label=STARS&labelColor=000000&color=000000&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y4NTE0OSI%2BPHBhdGggZD0iTTEyIDJsMy4wOSA2LjI2TDIyIDkuMjdsLTUgNC44NyAxLjE4IDYuODhMMTIgMTcuNzdsLTYuMTggMy4yNUw3IDE0LjE0IDIgOS4yN2w2LjkxLTEuMDF6Ii8%2BPC9zdmc%2B"></a>
   <img alt="Profile views" src="https://hits.sh/github.com/jatin0765.svg?style=for-the-badge&label=PROFILE%20VIEWS&labelColor=000000&color=000000&extraCount=90&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlEMzUzIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPHBhdGggZD0iTTEuNSAxMlM1LjUgNC41IDEyIDQuNSAyMi41IDEyIDIyLjUgMTIgMTguNSAxOS41IDEyIDE5LjUgMS41IDEyIDEuNSAxMnoiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIzLjIiIGZpbGw9IiMzOUQzNTMiLz48L3N2Zz4%3D">
@@ -136,15 +136,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=9BE9A8&currStreakNum=FFFFFF&sideLabels=26A641&sideNums=FFFFFF&dates=9BE9A8">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=39D353&currStreakNum=FFFFFF&sideLabels=E6EDF3&sideNums=FFFFFF&dates=8B949E">
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=F6FFF8&ring=26A641&fire=F85149&currStreakLabel=26A641&currStreakNum=222222&sideLabels=26A641&sideNums=222222&dates=26A641">
-    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=9BE9A8&currStreakNum=FFFFFF&sideLabels=26A641&sideNums=FFFFFF&dates=9BE9A8">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=jatin0765&hide_border=true&background=0D1117&ring=39D353&fire=F85149&currStreakLabel=39D353&currStreakNum=FFFFFF&sideLabels=E6EDF3&sideNums=FFFFFF&dates=8B949E">
   </picture>
 </p>
 
 <p align="center">
-  <img alt="GitHub stats" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/stats.svg" height="165">&nbsp;
-  <img alt="Top languages" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/top-langs.svg" height="165">
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/stats.svg?v=2" height="165">&nbsp;
+  <img alt="Top languages" src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/top-langs.svg?v=2" height="165">
 </p>
 
 <!-- ═══════════════ 8. CONTRIBUTION CALENDAR (SNAKE) ═══════════════ -->
