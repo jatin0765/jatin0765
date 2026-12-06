@@ -197,14 +197,14 @@ On branch main — new drops incoming, stay tuned 👀
 
 <h4 align="center">🤝 ping jatin</h4>
 
-<!-- Brand-colour badges. Delete any line you don't use. Replace the [PLACEHOLDERS] in the links. -->
+<!-- Real brand icons (36px). Replace the [PLACEHOLDERS] in the links; delete any <a> line you don't use. -->
 <p align="center">
-  <a href="https://linkedin.com/in/[YOUR_LINKEDIN]"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://x.com/[YOUR_X_HANDLE]"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://instagram.com/[YOUR_INSTAGRAM]"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://tiktok.com/@[YOUR_TIKTOK]"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
-  <a href="https://youtube.com/@[YOUR_YOUTUBE]"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="mailto:[YOUR_EMAIL]"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://linkedin.com/in/[YOUR_LINKEDIN]"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/[YOUR_X_HANDLE]"><img src="https://cdn.simpleicons.org/x/ffffff" width="36" height="36" alt="X" title="X"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/[YOUR_INSTAGRAM]"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="36" height="36" alt="Instagram" title="Instagram"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://tiktok.com/@[YOUR_TIKTOK]"><img src="https://cdn.simpleicons.org/tiktok/ffffff" width="36" height="36" alt="TikTok" title="TikTok"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/@[YOUR_YOUTUBE]"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="36" height="36" alt="YouTube" title="YouTube"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:[YOUR_EMAIL]"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" title="Email"></a>
 </p>
 
 <!-- ═══════════════════════ 12. FOOTER ═══════════════════════ -->
