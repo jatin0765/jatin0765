@@ -11,7 +11,7 @@
 <!-- ═══════════════════════════ 1. HEADER ═══════════════════════════ -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=2" alt="Jatin Prakash" width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/banner.svg?v=3" alt="Jatin Prakash" width="100%">
 </p>
 
 <h3 align="center">
@@ -130,7 +130,7 @@
 <h4 align="center">🐍 ./snake --eat-commits</h4>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/snake3d.svg?v=7" alt="3D snake eating contribution days" width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/snake3d.svg?v=8" alt="3D snake eating contribution days" width="100%">
 </p>
 
 <!-- ═══════════════════ 9. FEATURED PROJECTS ═══════════════════ -->
@@ -144,7 +144,6 @@ drwxr-xr-x  classified/     # 🔒 something big is compiling...
 jatin@geu:~/projects$ git status
 On branch main — new drops incoming, stay tuned 👀
 ```
-
 
 <!-- ═══════════════════ 10. SECRET FILE (easter egg) ═══════════════════ -->
 
