@@ -47,7 +47,7 @@
 <!-- ═══════════════ 4. NEURAL NET ANIMATION ═══════════════ -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg?v=2" alt="Animated neural network" width="75%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/neural-net.svg?v=5" alt="Animated neural network" width="75%">
 </p>
 
 <!-- ═══════════════════ 5. ROADMAP (diff-coloured) ═══════════════════ -->
