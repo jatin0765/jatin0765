@@ -41,7 +41,7 @@
 <!-- ═══════════════════ 3. SSH INTRO (animated) ═══════════════════ -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/ssh.svg" alt="ssh guest@jatin0765 - Access granted. Welcome, visitor." width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/main/assets/ssh.svg?v=2" alt="ssh guest@jatin0765 - Access granted. Welcome, visitor." width="100%">
 </p>
 
 <!-- ═══════════════ 4. NEURAL NET ANIMATION ═══════════════ -->
@@ -130,7 +130,7 @@
 <h4 align="center">🐍 ./snake --eat-commits</h4>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/snake3d.svg?v=1" alt="3D snake eating contribution days" width="100%">
+  <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/snake3d.svg?v=2" alt="3D snake eating contribution days" width="100%">
 </p>
 
 <!-- ═══════════════════ 9. FEATURED PROJECTS ═══════════════════ -->
@@ -144,6 +144,7 @@ drwxr-xr-x  classified/     # 🔒 something big is compiling...
 jatin@geu:~/projects$ git status
 On branch main — new drops incoming, stay tuned 👀
 ```
+
 
 <!-- ═══════════════════ 10. SECRET FILE (easter egg) ═══════════════════ -->
 
@@ -176,21 +177,7 @@ On branch main — new drops incoming, stay tuned 👀
   <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="100" alt="Quickdraw" title="Quickdraw">
 </p>
 
-<!-- ═══════════════════════ 12. CONNECT ═══════════════════════ -->
-
-<h4 align="center">🤝 ping jatin</h4>
-
-<!-- Real brand icons (36px). Replace the [PLACEHOLDERS] in the links; delete any <a> line you don't use. -->
-<p align="center">
-  <a href="https://linkedin.com/in/[YOUR_LINKEDIN]"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/[YOUR_X_HANDLE]"><img src="https://cdn.simpleicons.org/x/ffffff" width="36" height="36" alt="X" title="X"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/[YOUR_INSTAGRAM]"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="36" height="36" alt="Instagram" title="Instagram"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://tiktok.com/@[YOUR_TIKTOK]"><img src="https://cdn.simpleicons.org/tiktok/ffffff" width="36" height="36" alt="TikTok" title="TikTok"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://youtube.com/@[YOUR_YOUTUBE]"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="36" height="36" alt="YouTube" title="YouTube"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:[YOUR_EMAIL]"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" title="Email"></a>
-</p>
-
-<!-- ═══════════════════════ 13. FOOTER ═══════════════════════ -->
+<!-- ═══════════════════════ 12. FOOTER ═══════════════════════ -->
 
 <p align="center">
   <img alt="divider" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:39D353,100:0D1117&height=2">
