@@ -131,19 +131,20 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/jatin0765/jatin0765/output/snake3d.svg?v=8" alt="3D snake eating contribution days" width="100%">
 </p>
-<!-- ═══════════════════ 3. FEATURED PROJECTS ═══════════════════ -->
+<!-- ═══════════════════ 9. FEATURED PROJECTS ═══════════════════ -->
 
 <h4 align="center">🚀 ls ~/projects</h4>
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
+| **[edie](https://github.com/jatin0765/edie)** 🆕 | Local-first voice agent for Windows that runs 100% on-device (no cloud, no API keys). A 3-tier router (regex → embeddings → LLM) drives 131 actions, and taint tracking stopped 96/96 prompt-injection attack chains in a worst-case red-team test. Includes a live 3D observability dashboard. | Python · Whisper · Qwen3 · Kokoro · three.js | [Demo](https://jatin0765.github.io/edie/) · [Repo](https://github.com/jatin0765/edie) |
 | **[mini-db-engine](https://github.com/jatin0765/mini-db-engine)** | A page storage engine built from scratch: write-ahead log, CRC32 checksums, copy-on-write pages and crash recovery. Survives `kill -9` mid-write with every acknowledged commit intact. | Java 17 · Docker | [Demo](https://jatin0765.github.io/mini-db-engine/) |
 | **[HAQSETU](https://github.com/jatin0765/HAQSETU)** | An SMS and voice desk that reaches farmers on keypad phones and follows up until their crop-loss report is filed in time. Built at Code Relay 5.0, IIT Bhubaneswar. | TypeScript · Node | [Demo](https://jatin0765.github.io/HAQSETU/) · [Video](https://youtu.be/qsomvM3MI-g) |
 | **[Narrato](https://github.com/jatin0765/narrato)** | Turns Hindi, English or Hinglish scripts into AI voiceovers you can preview and download as MP3 or WAV. | Next.js · TypeScript | [Demo](https://narrato-two.vercel.app/) |
 | **[BriefReady](https://github.com/jatin0765/briefready)** | Turns a vague client request (email, WhatsApp chat or call notes) into a draft website brief you can quote from. | Next.js · TypeScript · CI | [Demo](https://briefready-nine-wheat.vercel.app/) |
 | **[TraceCycle](https://github.com/jatin0765/TraceCycle-Web)** | Traceable waste collection and verified recycling for a gram panchayat. Installable PWA, no build step. | JavaScript · PWA | [Demo](https://jatin0765.github.io/TraceCycle-Web/) |
 
-<!-- ═══════════════════ 4. OPEN SOURCE ═══════════════════ -->
+<!-- ═══════════════════ 9b. OPEN SOURCE ═══════════════════ -->
 
 <h4 align="center">🌱 git log --author=jatin0765 --upstream</h4>
 
